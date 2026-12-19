@@ -29,6 +29,14 @@ Mais de uma década em arquitetura, modernização e sustentação de plataforma
 
 - [**macos-dashboard-linux**](https://github.com/MarcioDuarte/macos-dashboard-linux): dashboard de produtividade nativo estilo macOS para Linux.
 
+Extensões para o GNOME Shell:
+
+- [**cursometer**](https://github.com/MarcioDuarte/cursometer): odômetro do cursor, com a distância que o mouse percorre por dia, gráficos e conquistas.
+- [**gnome-neon-trail**](https://github.com/MarcioDuarte/gnome-neon-trail): rastro neon para o cursor, com presets de cor, brilho e faíscas.
+- [**gnome-ninja-switcher**](https://github.com/MarcioDuarte/gnome-ninja-switcher): alternador e lançador de aplicativos por atalho global.
+- [**gnome-stage-manager**](https://github.com/MarcioDuarte/gnome-stage-manager): prateleira de janelas recentes na borda da tela, no estilo do Stage Manager do macOS.
+- [**gnome-vpn-monitor**](https://github.com/MarcioDuarte/gnome-vpn-monitor): monitora a conexão de VPN no painel e abre o terminal para conectar ou desconectar.
+
 ## 🎓 Formação
 
 - Especialização em Engenharia de Software, PUCPR (2014 – 2016)
