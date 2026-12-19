@@ -27,7 +27,6 @@ Mais de uma década em arquitetura, modernização e sustentação de plataforma
 
 ## 📂 Projetos
 
-- [**MyCoach**](https://github.com/MarcioDuarte/MyCoach): software de apoio ao gerenciamento de processos de coaching. Permite ao coach manter o plano de ação do coachee, monitorar e mensurar suas ações, guardar o histórico de sessões e metodologias aplicadas, facilitar a aplicação de metodologias e motivar o coachee com visualização de objetivos e metas atingidos.
 - [**macos-dashboard-linux**](https://github.com/MarcioDuarte/macos-dashboard-linux): dashboard de produtividade nativo estilo macOS para Linux.
 
 ## 🎓 Formação
