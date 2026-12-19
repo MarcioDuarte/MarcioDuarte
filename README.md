@@ -1,10 +1,5 @@
 # Olá, eu sou o Marcio 👋
 
-**Analista de Sistemas Sênior | Backend Java & Spring Boot**
-📍 Curitiba, Paraná · 💼 Dataprom
-
-Mais de uma década em arquitetura, modernização e sustentação de plataformas críticas, com alta disponibilidade e grande volume de transações. Foco em microsserviços, desempenho de banco de dados e engenharia robusta.
-
 ## 🛠️ Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
